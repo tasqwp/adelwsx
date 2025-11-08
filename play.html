@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пошли играть</title>
+<link rel="stylesheet" href="2.css">
+</head>
+<body>
+<h1>Пошли играть</h1>
+<h2>Выбери игру или впиши свой вариант:</h2>
+<div class="options-container">
+  <form action="https://formspree.io/f/xgvrwkkz" method="POST">
+    <button class="option" name="game" value="99 nights" type="submit">99 nights</button>
+    <button class="option" name="game" value="Doors" type="submit">Doors</button>
+    <button class="option" name="game" value="3008" type="submit">3008</button>
+    <button class="option" name="game" value="Brawl Stars" type="submit">Brawl Stars</button>
+  </form>
+</div>
+<form action="https://formspree.io/f/xgvrwkkz" method="POST" class="custom-form">
+  <input type="text" name="game" placeholder="Напиши название игры" required>
+  <button type="submit">Отправить</button>
+</form>
+<!-- Кнопка возврата на главный экран -->
+<div class="back-container">
+  <button class="option" onclick="location.href='index.html'">← На главную</button>
+</div>
+</body>
+</html>

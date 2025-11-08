@@ -1,0 +1,140 @@
+body {
+  background: linear-gradient(135deg, #2e004f, #4a00a0, #1a1a2e);
+  color: #fff;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* заголовок сверху */
+  padding-top: 50px;
+}
+
+h1 {
+  font-size: 4rem; /* очень большой */
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+/* Контейнер для кнопок с рамкой */
+.options-container {
+  background: rgba(75, 0, 160, 0.6); /* чуть ярче фона */
+  padding: 30px 50px;
+  border-radius: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Стили кнопок */
+.option {
+  padding: 25px 50px; /* размер кнопок */
+  font-size: 1.5rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+  color: #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3);
+}
+
+.option:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.7);
+}
+
+
+/* Контейнер для кнопок */
+.options {
+  display: flex; /* ставим в ряд */
+  flex-wrap: wrap; /* если не влезают, переход на следующую строку */
+  gap: 20px; /* расстояние между кнопками */
+  justify-content: center;
+}
+
+/* Стили кнопок */
+.option {
+  padding: 25px 50px; /* увеличиваем размер */
+  font-size: 1.5rem; /* крупный текст */
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #7b2ff7, #00d4ff); /* фиолетовый → небесно-голубой */
+  color: #eee; /* чуть светлее серого для текста */
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 0 5px rgba(0,0,0,0.3); /* легкая тень */
+}
+
+.option:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.7); /* светящийся эффект при наведении */
+}
+
+
+.custom-form {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* больше расстояния между полем и кнопкой */
+  align-items: center;
+  width: 100%;
+  max-width: 500px; /* форма не будет растягиваться слишком */
+}
+
+.custom-form input {
+  padding: 20px 25px; /* больше внутреннего отступа */
+  border-radius: 25px; /* более мягкие края */
+  border: none;
+  font-size: 1.3rem; /* крупнее текст */
+  width: 100%; /* занимает всю ширину контейнера */
+  box-sizing: border-box;
+}
+
+.custom-form button {
+  padding: 20px 40px; /* увеличиваем кнопку */
+  border-radius: 50px;
+  border: none;
+  font-size: 1.5rem; /* крупный текст на кнопке */
+  background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+  color: #eee;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 100%; /* кнопка по ширине формы */
+}
+
+.custom-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.7);
+}
+.back-button-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.back-button {
+  padding: 15px 35px;
+  border-radius: 50px;
+  border: none;
+  font-size: 1.3rem;
+  background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+  color: #eee;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.back-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.7);
+}
+
+.back-container {
+  margin-top: 30px; /* расстояние от формы */
+}

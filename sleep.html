@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Я хочу спать</title>
+<link rel="stylesheet" href="2.css">
+</head>
+<body>
+<h1>Я хочу спать</h1>
+<h2>Выбери способ отдыха или впиши свой:</h2>
+
+<div class="options-container">
+  <form action="https://formspree.io/f/xgvrwkkz" method="POST">
+    <button class="option" name="sleep" value="Включить ютуб" type="submit">Включить ютуб</button>
+    <button class="option" name="sleep" value="Почитать сказку" type="submit">Почитать сказку</button>
+    <button class="option" name="sleep" value="Дневной сон" type="submit">Дневной сон</button>
+  </form>
+</div>
+
+<form action="https://formspree.io/f/xgvrwkkz" method="POST" class="custom-form">
+  <input type="text" name="sleep" placeholder="Ваш вариант отдыха" required>
+  <button type="submit">Отправить</button>
+</form>
+
+<div class="back-container">
+  <button class="option" onclick="location.href='index.html'">← На главную</button>
+</div>
+</body>
+</html>

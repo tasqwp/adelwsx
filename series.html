@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Смотрим сериал</title>
+<link rel="stylesheet" href="2.css">
+</head>
+<body>
+<h1>Смотрим сериал</h1>
+<h2>Выбери сериал или впиши свой:</h2>
+
+<div class="options-container">
+  <form action="https://formspree.io/f/xgvrwkkz" method="POST">
+    <button class="option" name="series" value="Великолепный век" type="submit">Великолепный век</button>
+    <button class="option" name="series" value="Одни из нас" type="submit">Одни из нас</button>
+    <button class="option" name="series" value="Очень странные дела" type="submit">Очень странные дела</button>
+    <button class="option" name="series" value="Наследники: дар крови" type="submit">Наследники: дар крови</button>
+  </form>
+</div>
+
+<form action="https://formspree.io/f/xgvrwkkz" method="POST" class="custom-form">
+  <input type="text" name="series" placeholder="Напиши название сериала" required>
+  <button type="submit">Отправить</button>
+</form>
+
+<div class="back-container">
+  <button class="option" onclick="location.href='index.html'">← На главную</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Смотрим фильм</title>
+<link rel="stylesheet" href="2.css">
+</head>
+<body>
+<h1>Смотрим фильм</h1>
+<h2>Выбери фильм или впиши свой:</h2>
+
+<div class="options-container">
+  <form action="https://formspree.io/f/xgvrwkkz" method="POST">
+    <button class="option" name="film" value="Шаг вперед" type="submit">Шаг вперед</button>
+    <button class="option" name="film" value="Алиса в зазеркалье" type="submit">Алиса в зазеркалье</button>
+    <button class="option" name="film" value="Гарри Поттер" type="submit">Гарри Поттер</button>
+  </form>
+</div>
+
+<form action="https://formspree.io/f/xgvrwkkz" method="POST" class="custom-form">
+  <input type="text" name="film" placeholder="Напиши название фильма" required>
+  <button type="submit">Отправить</button>
+</form>
+
+<div class="back-container">
+    <button class="option" onclick="location.href='index.html'">← На главную</button>
+</div>
+</body>
+</html>
